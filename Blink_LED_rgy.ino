@@ -40,7 +40,6 @@ void loop() {
   digitalWrite(LED3, HIGH);   // turn the LED on (HIGH is the voltage level)
   delay(3000);                       // wait for a second
   digitalWrite(LED3, LOW);    // turn the LED off by making the voltage LOW
-  delay(3000); 
   //黃色 
   digitalWrite(LED2, HIGH);   // turn the LED on (HIGH is the voltage level)
   delay(100);                       // wait for a second
